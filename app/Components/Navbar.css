@@ -1,0 +1,10 @@
+.nav-item > .nav-link.active{
+    color: red;
+    
+}
+
+.nav-item > .nav-link:hover{
+    color:yellow;
+    background-color: black;
+    border-radius: 10px;
+}
