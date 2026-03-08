@@ -11,4 +11,4 @@ export abstract class Servicebase{
 //static bczz---The page is generated once (at build time) and reused for all users.
 
 
-static API_URL="https://fakestoreapi.com" }
+static API_URL="https://dummyjson.com" }

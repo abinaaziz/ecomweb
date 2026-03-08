@@ -19,7 +19,7 @@ export default function CartPage() {
               cart.map((item)=>{
                 return(
                     <div className='card h-100' style={{width:"18rem"}}>
-              <img src={item.image} className="card-img-top" alt="" 
+              <img src={item.images} className="card-img-top" alt="" 
                      style={{height:'200px',objectFit:'contain'}} />
                        <div className="card-body" >
                          <p className="card-title">{item.title}</p>

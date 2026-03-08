@@ -4,7 +4,8 @@ export class Productservice extends Servicebase{
    static async getAllProducts(){
     const res =await fetch(`${this.API_URL}/products`) 
     const data= await res.json()
-    return data;
+    //It returns an object containing the array----So the array is actually inside products.products.
+    return data.products;
 
     }
 

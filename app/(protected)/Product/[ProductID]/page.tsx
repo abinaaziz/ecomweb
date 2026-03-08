@@ -20,7 +20,7 @@ async function Detail(props:any) {
             <div className='row'>
                 <div className='col  text-centerd d-flex justify-content-center gap-1 '>
                      <div className='card h-100' style={{width:"18rem"}}>
-                    <img src={product.image} className="card-img-top" alt="" 
+                    <img src={product.images[0]} className="card-img-top" alt="" 
                      style={{height:'200px',objectFit:'contain'}}  />
   <div className="card-body" >
     
@@ -28,8 +28,12 @@ async function Detail(props:any) {
     <h5 className='card-price'>₹{product.price}</h5>
     <h6 className="card-category">{product.category}</h6>
     <p >{product.description}</p>
-    <b>⭐  {product.rating?.rate} ({product.rating?.count} ratings)</b>
-   
+    <b>⭐  {product.rating}</b>
+
+
+
+    {/* <b>⭐  {product.rating?.rate} ({product.rating?.count} ratings)</b>
+    */}
          <Productnavigations product={product}></Productnavigations>
 
    
